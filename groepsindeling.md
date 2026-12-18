@@ -123,7 +123,7 @@
 
 |  VMID | Naam              | Functie      | IP-adres |      vCPU |  RAM | Disk | Eigenaar |
 | ----: | ----------------- | ------------ | -------- | --------: | ---: | ---: | -------- |
-| `650` | `cyber-range-ctf` | `ctf hosten` | `<IP>`   | `2 cores` | `8`  | `16` | `Simon`  |
+| `650` | `cyber-range-ctf` | `ctf hosten` | `10.20.238.211 (https://cyberrange.ctf)`   | `2 cores` | `8`  | `16` | `Simon`  |
 
 ---
 
