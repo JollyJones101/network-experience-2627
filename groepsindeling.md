@@ -135,7 +135,7 @@
 | ----------------------------- | ---------------------------------------------------------- |
 | Groepsnummer en naam          | Groep 8                                                    |
 | Project                       | [Game Server as a Service](08-game-server-platform.md)     |
-| Repository                    | `https://github.com/HengdaLin/Minecraft-Server-network-experience-2627/tree/master` |
+| Repository                    | [stuff](https://github.com/HengdaLin/Minecraft-Server-network-experience-2627) |
 | Product owner / opdrachtgever | `Mathieu Leroy`                                            |
 
 ### Studenten
