@@ -100,6 +100,36 @@
 
 ---
 
+## Groep 4 - Network operations center
+
+### Identiteit
+
+| Veld                          | Waarde                                                    |
+| ----------------------------- | --------------------------------------------------------- |
+| Groepsnummer en naam          | Groep 4                                                   |
+| Project                       | [Network operations center](projecten/04-network-operations-center.md) |
+| Repository                    | [Monitoring](https://github.com/Jschacht06/monitoring) |
+
+
+### Studenten
+
+| Naam   | Primaire rol | GitHub-gebruiker |
+| ------ | ------------ | ---------------- |
+| Juha   | `Data verameling opzetten`      | [Jschacht06](https://github.com/Jschacht06)       |
+| Arthur  | `Dashboard voor data maken`      | [Arthur-Brassaert](https://github.com/Arthur-Brassaert)       |
+
+> Rollen zijn verantwoordelijkheden, geen taakmuren. Iedereen moet het totaalontwerp kunnen uitleggen.
+
+### VM
+
+|   CTID | Naam     | Functie     | IP-adres |  Cores |    RAM |   Disk | Eigenaar | Proxmox Server |
+| -----: | -------- | ----------- | -------- | ----: | -----: | -----: | -------- | ----- |
+| `667` | `noc-core` | `NOC data collector` | `10.20.249.33/16`   | `2` | `4 GiB` | `32 GiB` | `Juha` | `smith` |
+| `668` | `noc-logs` | `NOC log collector en dashboard host` | `10.20.253.157/16`   | `2` | `2 GiB` | `30 GiB` | `Arthur` | `smith` |
+
+
+---
+
 ## Groep 6 - Cyber Range CTF
 
 ### Identiteit
@@ -223,3 +253,30 @@
 
 ---
 
+## Groep / - JBOD storage server
+
+### Identiteit
+
+| Veld                          | Waarde                                                    |
+| ----------------------------- | --------------------------------------------------------- |
+| Groepsnummer en naam          | Groep /                                                   |
+| Project                       | / |
+| Repository                    | [network-experience-storage-server](https://github.com/Arthur-Brassaert/network-experience-storage-server) |
+
+
+### Studenten
+
+| Naam   | Primaire rol | GitHub-gebruiker |
+| ------ | ------------ | ---------------- |
+| Arthur  | `Storage server opzetten`      | [Arthur-Brassaert](https://github.com/Arthur-Brassaert)       |
+
+> Rollen zijn verantwoordelijkheden, geen taakmuren. Iedereen moet het totaalontwerp kunnen uitleggen.
+
+### VM
+
+|   VMID | Naam     | Functie     | IP-adres |  vCPU |    RAM |   Disk | Eigenaar | Proxmox Server |
+| -----: | -------- | ----------- | -------- | ----: | -----: | -----: | -------- | ----- |
+| `100` | `noc-core` | `NOC data collector` | `10.21.1.33/16`   | `4` | `8 GiB` | `32 GiB` | `root` | `wither (https://10.21.1.30:8006/)` |
+
+
+---
